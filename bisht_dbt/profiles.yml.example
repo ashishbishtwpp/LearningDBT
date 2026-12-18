@@ -1,0 +1,11 @@
+bisht_dbt:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev11
+      host: dbc-34a3114f-699a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/c7fe477fc28f6014
+      schema: dbt_tutorial_dev11.source
+      threads: 1
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev

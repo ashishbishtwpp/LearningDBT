@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: bronze_date
+    description: "converting into view bronze_date records"
+    config:
+      materialized: view
+
+  - name: bronze_product
+    description: "converting into view bronze_product records"
+    config:
+      materialized: view
+
+  - name: bronze_sales
+    description: "Applying the data test into the bronze_sales columns"
+    columns:
+      - name: sales_id
+        data_tests:
+          - unique
+          - not_null
+      - name: gross_amount
+        data_tests:
+          - generic_non_negative
+
+  - name: bronze_store
+    description: "Applying the data test into the bronze_store columns"
+    columns:
+      - name: store_sk
+        data_tests:
+          - unique
+          - not_null
+      - name: store_name
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - 'MegaMart Manhattan'
+                  - 'MegaMart Brooklyn'
+                  - 'MegaMart Austin'
+                  - 'MegaMart San Jose'
+                  - 'MegaMart Toronto'
+              config:
+                severity: warn

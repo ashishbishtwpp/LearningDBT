@@ -1,0 +1,281 @@
+[0m15:37:36.416207 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ae506e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c67a990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c67ad50>]}
+
+
+============================== 15:37:36.521902 | 00e64ee8-ce40-4cc0-bb9e-50743eac7518 ==============================
+[0m15:37:36.521902 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:37:36.522290 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'quiet': 'False', 'log_format': 'default', 'target_path': 'None', 'write_json': 'True', 'introspect': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'empty': 'None', 'log_path': 'logs', 'hints_enabled': 'True', 'printer_width': '80', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'profiles_dir': '/Users/ashish.bisht/.dbt', 'partial_parse': 'True', 'version_check': 'True', 'use_colors': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'debug': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m15:37:36.648767 [info ] [MainThread]: Creating dbt configuration folder at /Users/ashish.bisht/.dbt
+[0m15:45:10.055096 [debug] [MainThread]: Starter project path: /Users/ashish.bisht/Learning DBT/.venv/lib/python3.15/site-packages/dbt/include/starter_project
+[0m15:45:10.115580 [info ] [MainThread]: Setting up your profile.
+[0m15:45:56.568920 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:45:56.571692 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:45:56.572078 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:54:50.815180 [info ] [MainThread]: Profile ashish_dbt written to /Users/ashish.bisht/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m15:54:50.892242 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m15:54:50.901287 [info ] [MainThread]: dbt version: 1.12.8
+[0m15:54:50.901908 [info ] [MainThread]: python version: 3.15.3
+[0m15:54:50.902057 [info ] [MainThread]: python path: /Users/ashish.bisht/Learning DBT/.venv/bin/python
+[0m15:54:50.902446 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit-Mach-O
+[0m15:54:51.000751 [info ] [MainThread]: Using profiles dir at /Users/ashish.bisht/.dbt
+[0m15:54:51.001000 [info ] [MainThread]: Using profiles.yml file at /Users/ashish.bisht/.dbt/profiles.yml
+[0m15:54:51.001125 [info ] [MainThread]: Using dbt_project.yml file at /Users/ashish.bisht/Learning DBT/ashish_dbt/dbt_project.yml
+[0m15:54:51.055072 [info ] [MainThread]: Configuration:
+[0m15:54:51.055328 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:54:51.055457 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:54:51.055565 [info ] [MainThread]: Required dependencies:
+[0m15:54:51.056674 [debug] [MainThread]: Executing "git --help"
+[0m15:54:51.125882 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:54:51.126414 [debug] [MainThread]: STDERR: "b''"
+[0m15:54:51.126591 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:54:51.126740 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:54:51.126872 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:54:51.126982 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ashish_dbt", target "dev" invalid: Runtime Error
+    The schema should not contain '.': dbt_tutorial_dev11.source
+    If you are trying to set a catalog, please use `catalog` instead.
+    
+
+
+[0m15:54:51.127703 [info ] [MainThread]: Your new dbt project "ashish_dbt" was created!
+Initialized new project in /Users/ashish.bisht/Learning DBT/ashish_dbt/ashish_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:54:51.127843 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m15:54:51.216808 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 986.3785, "process_in_blocks": "0", "process_kernel_time": 2.253078, "process_mem_max_rss": "150781952", "process_out_blocks": "0", "process_user_time": 4.82729}
+[0m15:54:51.227436 [debug] [MainThread]: Command `dbt init` succeeded at 15:54:51.225627 after 986.39 seconds
+[0m15:54:51.229298 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1155cc2b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f03a0f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f174d10>]}
+[0m15:54:51.230520 [debug] [MainThread]: Flushing usage events
+[0m15:54:52.565359 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:55:11.454565 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d9846e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f1ae990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f1aed50>]}
+
+
+============================== 15:55:11.470532 | 40a9160c-436e-44ab-9cec-3ac0a1838b49 ==============================
+[0m15:55:11.470532 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:55:11.471015 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'printer_width': '80', 'partial_parse': 'True', 'introspect': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'debug': 'False', 'version_check': 'True', 'write_json': 'True', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'warn_error': 'None', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'no_print': 'None', 'target_path': 'None', 'log_format': 'default', 'quiet': 'False', 'profiles_dir': '/Users/ashish.bisht/.dbt', 'empty': 'None', 'hints_enabled': 'True'}
+[0m15:55:11.668099 [info ] [MainThread]: dbt version: 1.12.8
+[0m15:55:11.669230 [info ] [MainThread]: python version: 3.15.3
+[0m15:55:11.669723 [info ] [MainThread]: python path: /Users/ashish.bisht/Learning DBT/.venv/bin/python
+[0m15:55:11.670124 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit-Mach-O
+[0m15:55:15.121394 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:55:15.122027 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:55:15.122288 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:55:20.190193 [info ] [MainThread]: Using profiles dir at /Users/ashish.bisht/.dbt
+[0m15:55:20.191349 [info ] [MainThread]: Using profiles.yml file at /Users/ashish.bisht/.dbt/profiles.yml
+[0m15:55:20.191535 [info ] [MainThread]: Using dbt_project.yml file at /Users/ashish.bisht/Learning DBT/dbt_project.yml
+[0m15:55:20.191739 [info ] [MainThread]: Configuration:
+[0m15:55:20.191882 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:55:20.192009 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m15:55:20.192200 [info ] [MainThread]: Required dependencies:
+[0m15:55:20.192780 [debug] [MainThread]: Executing "git --help"
+[0m15:55:20.262182 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:55:20.262819 [debug] [MainThread]: STDERR: "b''"
+[0m15:55:20.263013 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:55:20.263237 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:55:20.263483 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:55:20.263618 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ashish_dbt", target "dev" invalid: Runtime Error
+    The schema should not contain '.': dbt_tutorial_dev11.source
+    If you are trying to set a catalog, please use `catalog` instead.
+    
+
+
+[0m15:55:20.263753 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/ashish.bisht/Learning DBT/dbt_project.yml> not found
+
+[0m15:55:20.268051 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 8.971965, "process_in_blocks": "0", "process_kernel_time": 1.939627, "process_mem_max_rss": "175325184", "process_out_blocks": "0", "process_user_time": 2.971928}
+[0m15:55:20.268776 [debug] [MainThread]: Command `dbt debug` failed at 15:55:20.268698 after 8.97 seconds
+[0m15:55:20.269301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x117ab8e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x117633890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111a68490>]}
+[0m15:55:20.269825 [debug] [MainThread]: Flushing usage events
+[0m15:55:21.398681 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:08:11.785808 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108ca46e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4ce990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a4ced50>]}
+
+
+============================== 22:08:11.797388 | 32507004-c3b7-4304-8c37-a932843e3203 ==============================
+[0m22:08:11.797388 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:08:11.797994 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'use_experimental_parser': 'False', 'use_colors': 'True', 'debug': 'False', 'partial_parse': 'True', 'log_path': 'logs', 'target_path': 'None', 'printer_width': '80', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt init', 'introspect': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'warn_error': 'None', 'static_parser': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/ashish.bisht/.dbt', 'log_cache_events': 'False', 'no_print': 'None', 'empty': 'None'}
+[0m22:08:29.429339 [debug] [MainThread]: Starter project path: /Users/ashish.bisht/Learning DBT/.venv/lib/python3.15/site-packages/dbt/include/starter_project
+[0m22:08:29.466249 [info ] [MainThread]: Setting up your profile.
+[0m22:08:37.955324 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:08:37.959117 [info ] [MainThread]: dbt version: 1.12.8
+[0m22:08:37.959371 [info ] [MainThread]: python version: 3.15.3
+[0m22:08:37.959567 [info ] [MainThread]: python path: /Users/ashish.bisht/Learning DBT/.venv/bin/python
+[0m22:08:37.959743 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit-Mach-O
+[0m22:08:40.853188 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:08:40.854334 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:08:40.854732 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m22:08:46.960712 [info ] [MainThread]: Using profiles dir at /Users/ashish.bisht/.dbt
+[0m22:08:46.961115 [info ] [MainThread]: Using profiles.yml file at /Users/ashish.bisht/.dbt/profiles.yml
+[0m22:08:46.961337 [info ] [MainThread]: Using dbt_project.yml file at /Users/ashish.bisht/Learning DBT/ashish_dbt/dbt_project.yml
+[0m22:08:47.010336 [info ] [MainThread]: Configuration:
+[0m22:08:47.010609 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m22:08:47.010767 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:08:47.010882 [info ] [MainThread]: Required dependencies:
+[0m22:08:47.011547 [debug] [MainThread]: Executing "git --help"
+[0m22:08:47.088500 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:08:47.089133 [debug] [MainThread]: STDERR: "b''"
+[0m22:08:47.089301 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:08:47.089496 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m22:08:47.089677 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:08:47.089802 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ashish_dbt", target "dev" invalid: Runtime Error
+    The schema should not contain '.': dbt_tutorial_dev11.source
+    If you are trying to set a catalog, please use `catalog` instead.
+    
+
+
+[0m22:08:47.090145 [info ] [MainThread]: Your new dbt project "ashish_dbt" was created!
+Initialized new project in /Users/ashish.bisht/Learning DBT/ashish_dbt/ashish_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:08:47.090283 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m22:08:47.130389 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 35.499374, "process_in_blocks": "0", "process_kernel_time": 1.672859, "process_mem_max_rss": "202031104", "process_out_blocks": "0", "process_user_time": 2.809725}
+[0m22:08:47.131291 [debug] [MainThread]: Command `dbt init` succeeded at 22:08:47.131200 after 35.50 seconds
+[0m22:08:47.131656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112e08fc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11297fad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cd7c7c0>]}
+[0m22:08:47.132174 [debug] [MainThread]: Flushing usage events
+[0m22:08:49.299128 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:09:00.332708 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b4386e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc62990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc62d50>]}
+
+
+============================== 22:09:00.336143 | 0a570ae7-8895-4059-b5e4-93040692e79b ==============================
+[0m22:09:00.336143 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:09:00.336516 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'warn_error': 'None', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'empty': 'None', 'use_colors': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_path': 'logs', 'log_cache_events': 'False', 'write_json': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'printer_width': '80', 'partial_parse': 'True', 'profiles_dir': '/Users/ashish.bisht/.dbt', 'no_print': 'None', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'debug': 'False'}
+[0m22:09:00.355792 [info ] [MainThread]: dbt version: 1.12.8
+[0m22:09:00.356072 [info ] [MainThread]: python version: 3.15.3
+[0m22:09:00.356192 [info ] [MainThread]: python path: /Users/ashish.bisht/Learning DBT/.venv/bin/python
+[0m22:09:00.356344 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit-Mach-O
+[0m22:09:00.993714 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:09:00.993977 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:09:00.994122 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m22:09:01.801488 [info ] [MainThread]: Using profiles dir at /Users/ashish.bisht/.dbt
+[0m22:09:01.801738 [info ] [MainThread]: Using profiles.yml file at /Users/ashish.bisht/.dbt/profiles.yml
+[0m22:09:01.801866 [info ] [MainThread]: Using dbt_project.yml file at /Users/ashish.bisht/Learning DBT/dbt_project.yml
+[0m22:09:01.801999 [info ] [MainThread]: Configuration:
+[0m22:09:01.802110 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m22:09:01.802217 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m22:09:01.802317 [info ] [MainThread]: Required dependencies:
+[0m22:09:01.802676 [debug] [MainThread]: Executing "git --help"
+[0m22:09:01.825890 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:09:01.826378 [debug] [MainThread]: STDERR: "b''"
+[0m22:09:01.826553 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:09:01.826747 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m22:09:01.826983 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m22:09:01.827114 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "ashish_dbt", target "dev" invalid: Runtime Error
+    The schema should not contain '.': dbt_tutorial_dev11.source
+    If you are trying to set a catalog, please use `catalog` instead.
+    
+
+
+[0m22:09:01.827239 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/ashish.bisht/Learning DBT/dbt_project.yml> not found
+
+[0m22:09:01.835712 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 1.5928286, "process_in_blocks": "0", "process_kernel_time": 0.384007, "process_mem_max_rss": "247676928", "process_out_blocks": "0", "process_user_time": 1.254409}
+[0m22:09:01.836753 [debug] [MainThread]: Command `dbt debug` failed at 22:09:01.836688 after 1.59 seconds
+[0m22:09:01.837735 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1155d4e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11514f890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f51c490>]}
+[0m22:09:01.838087 [debug] [MainThread]: Flushing usage events
+[0m22:09:02.823114 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:09:18.601876 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10da846e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2ae990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2aed50>]}
+
+
+============================== 22:09:18.605152 | be70c305-6188-4be6-b4af-3f1134b18b1c ==============================
+[0m22:09:18.605152 [info ] [MainThread]: Running with dbt=1.12.8
+[0m22:09:18.605460 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'use_colors': 'True', 'partial_parse': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'log_format': 'default', 'log_path': 'logs', 'introspect': 'True', 'write_json': 'True', 'profiles_dir': '/Users/ashish.bisht/.dbt', 'indirect_selection': 'eager', 'debug': 'False', 'no_print': 'None', 'invocation_command': 'dbt init', 'static_parser': 'True', 'quiet': 'False', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'version_check': 'True'}
+[0m22:09:53.779245 [debug] [MainThread]: Starter project path: /Users/ashish.bisht/Learning DBT/.venv/lib/python3.15/site-packages/dbt/include/starter_project
+[0m22:09:53.825412 [info ] [MainThread]: Setting up your profile.
+[0m22:09:59.881269 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m22:09:59.882012 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m22:09:59.882157 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m22:14:58.970879 [info ] [MainThread]: Profile bisht_dbt written to /Users/ashish.bisht/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m22:14:58.989022 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m22:14:58.991305 [info ] [MainThread]: dbt version: 1.12.8
+[0m22:14:58.991549 [info ] [MainThread]: python version: 3.15.3
+[0m22:14:58.991747 [info ] [MainThread]: python path: /Users/ashish.bisht/Learning DBT/.venv/bin/python
+[0m22:14:58.992339 [info ] [MainThread]: os info: macOS-27.2.1-arm64-arm-64bit-Mach-O
+[0m22:14:59.071229 [info ] [MainThread]: Using profiles dir at /Users/ashish.bisht/.dbt
+[0m22:14:59.071627 [info ] [MainThread]: Using profiles.yml file at /Users/ashish.bisht/.dbt/profiles.yml
+[0m22:14:59.071799 [info ] [MainThread]: Using dbt_project.yml file at /Users/ashish.bisht/Learning DBT/bisht_dbt/dbt_project.yml
+[0m22:14:59.071973 [info ] [MainThread]: adapter type: databricks
+[0m22:14:59.072093 [info ] [MainThread]: adapter version: 1.10.9
+[0m22:14:59.119327 [info ] [MainThread]: Configuration:
+[0m22:14:59.119564 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:14:59.119687 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:14:59.119799 [info ] [MainThread]: Required dependencies:
+[0m22:14:59.120030 [debug] [MainThread]: Executing "git --help"
+[0m22:14:59.251774 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:14:59.252395 [debug] [MainThread]: STDERR: "b''"
+[0m22:14:59.252570 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:14:59.252720 [info ] [MainThread]: Connection:
+[0m22:14:59.252893 [info ] [MainThread]:   host: dbc-34a3114f-699a.cloud.databricks.com
+[0m22:14:59.253001 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/c7fe477fc28f6014
+[0m22:14:59.253165 [info ] [MainThread]:   catalog: dbt_tutorial_dev11
+[0m22:14:59.253329 [info ] [MainThread]:   schema: source
+[0m22:14:59.253797 [info ] [MainThread]: Registered adapter: databricks=1.10.9
+[0m22:14:59.655406 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m22:14:59.655770 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m22:14:59.655945 [debug] [MainThread]: Using databricks connection "debug"
+[0m22:14:59.656075 [debug] [MainThread]: On debug: select 1 as id
+[0m22:14:59.656198 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:15:04.183717 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f1f582-364d-177c-aa20-f1ca72bc47bf) - Created
+[0m22:15:07.082622 [debug] [MainThread]: SQL status: OK in 7.420 seconds
+[0m22:15:07.086593 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f1f582-364d-177c-aa20-f1ca72bc47bf, command-id=01f1f582-370d-16de-825a-f188e6084dd4) - Closing
+[0m22:15:07.488704 [debug] [MainThread]: On debug: Close
+[0m22:15:07.489574 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f1f582-364d-177c-aa20-f1ca72bc47bf) - Closing
+[0m22:15:07.823425 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:15:07.824403 [info ] [MainThread]: [32mAll checks passed![0m
+[0m22:15:07.826027 [info ] [MainThread]: Your new dbt project "bisht_dbt" was created!
+Initialized new project in /Users/ashish.bisht/Learning DBT/bisht_dbt/bisht_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:15:07.904234 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 349.38287, "process_in_blocks": "0", "process_kernel_time": 0.706634, "process_mem_max_rss": "202702848", "process_out_blocks": "0", "process_user_time": 1.578471}
+[0m22:15:07.907074 [debug] [MainThread]: Command `dbt init` succeeded at 22:15:07.906596 after 349.39 seconds
+[0m22:15:07.908092 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x117d63950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111862330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105a339b0>]}
+[0m22:15:07.908802 [debug] [MainThread]: Flushing usage events
+[0m22:15:08.986011 [debug] [MainThread]: An error was encountered while trying to flush usage events
