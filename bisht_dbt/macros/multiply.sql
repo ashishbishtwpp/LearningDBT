@@ -1,3 +1,3 @@
-{% macro multiply(x, y)%}
-    {{ x * y }}
+{% macro multiply(x, y) %}
+    {{ x }} * {{ y }}
 {% endmacro %}
